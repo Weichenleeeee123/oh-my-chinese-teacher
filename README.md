@@ -17,6 +17,10 @@
 一句话触发，Claude 就会变成一位带过多届高三、有一线阅卷经验的语文老师，  
 陪你走完 **审题 · 立意 · 提纲 · 范文 · 批改 · 素材推荐** 的全流程。
 
+```bash
+npx skills add Weichenleeeee123/oh-my-chinese-teacher
+```
+
 </div>
 
 ---
@@ -99,13 +103,13 @@
 ### 方式一：一行命令
 
 ```bash
-npx skills add <your-github-username>/oh-my-chinese-teacher
+npx skills add Weichenleeeee123/oh-my-chinese-teacher
 ```
 
 ### 方式二：本地加载
 
 ```bash
-git clone https://github.com/<your-github-username>/oh-my-chinese-teacher.git ~/.claude/skills/oh-my-chinese-teacher
+git clone https://github.com/Weichenleeeee123/oh-my-chinese-teacher.git ~/.claude/skills/oh-my-chinese-teacher
 ```
 
 重启 Claude Code 就自动生效。在对话里随便说一句 "**帮我审这道作文题**" 就会触发。
